@@ -1,0 +1,5 @@
+---
+# TODO: Prometheus, Grafana, node_exporter и дашборды CrowdSec.
+- name: Monitoring role placeholder
+  ansible.builtin.debug:
+    msg: "monitoring: роль будет реализована на следующем этапе"

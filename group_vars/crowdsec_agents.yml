@@ -1,0 +1,8 @@
+---
+crowdsec_lapi_url: "https://{{ lapi_ip }}:8080"
+crowdsec_agent_collections:
+  - crowdsecurity/linux
+  - crowdsecurity/nginx
+crowdsec_bouncer_mode: nftables
+crowdsec_bouncer_update_frequency: 2s
+crowdsec_bouncer_deny_action: DROP

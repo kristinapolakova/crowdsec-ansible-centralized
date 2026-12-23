@@ -1,0 +1,14 @@
+---
+management_cidr: 192.168.56.0/24
+service_cidr: 192.168.57.0/24
+admin_ip: 192.168.56.1
+
+lapi_host: core
+lapi_ip: 192.168.56.10
+lapi_url: "https://{{ lapi_ip }}:8080"
+
+timezone: Europe/Moscow
+crowdsec_bouncer_package: crowdsec-firewall-bouncer-nftables
+gui_port: 8443
+prometheus_port: 9090
+grafana_port: 3000

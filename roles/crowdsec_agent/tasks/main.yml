@@ -1,0 +1,6 @@
+---
+# TODO: установка Log Processor, отключение локального LAPI,
+# регистрация на core LAPI, коллекции и acquisition.
+- name: CrowdSec agent role placeholder
+  ansible.builtin.debug:
+    msg: "crowdsec_agent: роль будет реализована на следующем этапе"

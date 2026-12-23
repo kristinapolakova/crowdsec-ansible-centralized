@@ -1,0 +1,6 @@
+---
+# TODO: установка crowdsec-firewall-bouncer-nftables,
+# настройка api_url, api_key и режима nftables.
+- name: CrowdSec bouncer role placeholder
+  ansible.builtin.debug:
+    msg: "crowdsec_bouncer: роль будет реализована на следующем этапе"

@@ -1,0 +1,27 @@
+---
+- name: Verify CrowdSec stack
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: CrowdSec service is active
+      ansible.builtin.command: systemctl is-active crowdsec
+      register: cs_active
+      changed_when: false
+      failed_when: cs_active.stdout != "active"
+      when: inventory_hostname in groups['crowdsec_lapi'] + groups['crowdsec_agents']
+
+    - name: LAPI is reachable
+      ansible.builtin.command: cscli lapi status
+      changed_when: false
+      when: inventory_hostname in groups['crowdsec_lapi'] + groups['crowdsec_agents']
+
+    - name: Bouncer table exists
+      ansible.builtin.command: nft list table ip crowdsec
+      changed_when: false
+      when: inventory_hostname in groups['crowdsec_agents']
+
+    - name: UFW is active
+      ansible.builtin.command: ufw status
+      register: ufw_status
+      changed_when: false
+      failed_when: "'Status: active' not in ufw_status.stdout"
