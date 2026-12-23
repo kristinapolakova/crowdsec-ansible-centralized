@@ -1,8 +1,0 @@
----
-# Скопируйте этот файл в group_vars/vault.yml и зашифруйте:
-#   ansible-vault encrypt group_vars/vault.yml
-# Не коммитьте реальный vault.yml в открытый репозиторий без шифрования.
-
-vault_lapi_registration_token: "CHANGE_ME_32_CHARS_MINIMUM_123456"
-vault_bouncer_api_key: "CHANGE_ME_BOUNCER_API_KEY"
-vault_gui_admin_password_hash: "CHANGE_ME_ARGON2ID_HASH"

@@ -1,5 +1,0 @@
----
-# TODO: установка CrowdSec LAPI, TLS, profiles.yaml и auto_registration.
-- name: CrowdSec LAPI role placeholder
-  ansible.builtin.debug:
-    msg: "crowdsec_lapi: роль будет реализована на следующем этапе"

@@ -1,5 +1,0 @@
----
-# TODO: FastAPI + Vue 3 + Nginx + TLS + JWT/RBAC + audit log.
-- name: GUI role placeholder
-  ansible.builtin.debug:
-    msg: "gui: роль будет реализована на следующем этапе"
